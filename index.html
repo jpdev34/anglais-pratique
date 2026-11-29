@@ -477,14 +477,14 @@ th { letter-spacing: .06em; }
   [data-style="jeune"] .skill[aria-selected="true"]::after { color: var(--tc); }
 }
 
-/* ---------- ADULTE : sombre et élégant, verre dépoli, aurore animée, lumière qui suit la souris ---------- */
+/* ---------- PRO (data-style="adulte") : toujours sombre, élégant, verre dépoli, aurore animée, lumière qui suit la souris ---------- */
 :root[data-style="adulte"] {
-  --abyss: #f2f0eb; --panel: rgba(255,255,255,.7); --panel-2: rgba(255,255,255,.7); --rune: rgba(25,32,48,.12);
-  --gold: #0d6b73; --gold-dim: #9cc9cb; --arcane: #0d6b73; --arcane-dim: #cfe4e4;
-  --parch: #15181e; --mute: #5a616d; --good: #18794e; --good-bg: rgba(24,121,78,.09); --bad: #b4372c; --bad-bg: rgba(180,55,44,.08);
-  --field: rgba(255,255,255,.62); --soft: rgba(13,107,115,.08); --on-accent: #ffffff; --pron: #8d5b0f;
-  --grad: linear-gradient(110deg, #0d6b73, #3c5bd6 55%, #a0691a);
-  --spot: rgba(13,107,115,.10); --edge: rgba(255,255,255,.7);
+  --abyss: #090c13; --panel: rgba(20,25,36,.6); --panel-2: rgba(20,25,36,.6); --rune: rgba(255,255,255,.09);
+  --gold: #63d6ca; --gold-dim: #285c5a; --arcane: #63d6ca; --arcane-dim: #1d3b3c;
+  --parch: #e8ecf2; --mute: #98a1b0; --good: #6fdca5; --good-bg: rgba(111,220,165,.1); --bad: #ff8f84; --bad-bg: rgba(255,143,132,.1);
+  --field: rgba(8,11,18,.55); --soft: rgba(99,214,202,.09); --on-accent: #04201d; --pron: #e6bb6d;
+  --grad: linear-gradient(110deg, #63d6ca, #8ea2ff 55%, #e6bb6d);
+  --spot: rgba(99,214,202,.12); --edge: rgba(255,255,255,.08); color-scheme: dark;
   --f-head: "Sora", "Inter", "Segoe UI", system-ui, sans-serif; --f-title: var(--f-head);
   --f-body: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
 }
@@ -572,7 +572,7 @@ th { letter-spacing: .06em; }
       <button type="button" class="btn ghost" id="reg-btn">Réglages</button>
       <button type="button" class="btn ghost" id="upd-btn" title="Vérifier les mises à jour">⟳ Mises à jour</button>
     </div>
-    <div class="stylesw" role="group" aria-label="Style de l'interface"><button type="button" data-style="jeune" aria-pressed="true">Étudiant</button><button type="button" data-style="adulte" aria-pressed="false">Adulte</button></div>
+    <div class="stylesw" role="group" aria-label="Style de l'interface"><button type="button" data-style="jeune" aria-pressed="true">Étudiant</button><button type="button" data-style="adulte" aria-pressed="false">Pro</button></div>
     <div class="prog" aria-label="Progression"><span id="prog-ph">0 phrase corrigée</span><span id="prog-fi">0 fiche lue</span></div>
   </header>
 
@@ -731,9 +731,9 @@ th { letter-spacing: .06em; }
     <div class="stackr" id="maj">
       <h3>Mises à jour</h3>
       <p>L'application vérifie toute seule s'il y a du nouveau contenu, à chaque ouverture puis toutes les heures. Quand une nouvelle version est en ligne, un bandeau « Mettre à jour » apparaît : un clic suffit, ta progression est conservée.</p>
-      <div class="actions"><button type="button" class="btn" id="upd-check">Vérifier les mises à jour</button><span class="hint" id="upd-state">Version installée : <span id="app-ver">ap-20261129-0610</span></span></div>
+      <div class="actions"><button type="button" class="btn" id="upd-check">Vérifier les mises à jour</button><span class="hint" id="upd-state">Version installée : <span id="app-ver">ap-20261129-0919</span></span></div>
       <h3>Nouveautés</h3>
-      <ul class="news"><li><b>29 novembre 2026 :</b> 8 leçons de niveau C1 et 6 leçons de niveau C2 (rubrique Cours) : inversion, conditionnels mixtes, nuance, registre formel, négociation, subjonctif, idiomes, understatement britannique, style écrit, rhétorique.</li><li><b>29 novembre 2026 :</b> rubriques « Situations » (31 situations de la vie courante) et « Civilisation » (géographie, politique, histoire et littérature du Royaume-Uni et des États-Unis), bouton « Vérifier les mises à jour ».</li><li><b>29 novembre 2026 :</b> tous les cours des 12 semaines et 12 leçons de niveau avancé ; styles Étudiant et Adulte.</li></ul>
+      <ul class="news"><li><b>29 novembre 2026 :</b> le style « Adulte » s'appelle maintenant « Pro » et reste sombre en permanence.</li><li><b>29 novembre 2026 :</b> 8 leçons de niveau C1 et 6 leçons de niveau C2 (rubrique Cours) : inversion, conditionnels mixtes, nuance, registre formel, négociation, subjonctif, idiomes, understatement britannique, style écrit, rhétorique.</li><li><b>29 novembre 2026 :</b> rubriques « Situations » (31 situations de la vie courante) et « Civilisation » (géographie, politique, histoire et littérature du Royaume-Uni et des États-Unis), bouton « Vérifier les mises à jour ».</li><li><b>29 novembre 2026 :</b> tous les cours des 12 semaines et 12 leçons de niveau avancé ; styles Étudiant et Pro.</li></ul>
     </div>
     <div class="stackr">
       <h3>Soutenir le projet</h3>
