@@ -1,5 +1,5 @@
 /* Version du cache : changée à chaque construction (build_web.py) pour déclencher la mise à jour. */
-const VERSION = 'ap-20261129-0920';
+const VERSION = 'ap-20261129-0922';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL))); });
 self.addEventListener('activate', e => {
